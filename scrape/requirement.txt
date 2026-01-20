@@ -1,0 +1,13 @@
+conda create -U train_env  python=3.10
+conda activate base
+conda activate train_env
+
+pip install unsloth vllm
+pip install "transformers[torch]"
+pip install "unsloth[windows] @ git+https://github.com/unslothai/unsloth.git"
+pip install --upgrade --force-reinstall --no-cache-dir unsloth
+pip install triton-windows
+pip install "numpy<2"
+pip install --upgrade "tensorflow<2.15"
+pip install "opencv-python<4.12" "opencv-python-headless<4.12"
+pip install "xformers<0.0.32"
